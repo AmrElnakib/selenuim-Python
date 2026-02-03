@@ -1,0 +1,10 @@
+ui_automation_py/
+├── tests/                # Test suites (pytest files)
+│   ├── conftest.py       # Global fixtures and setup
+│   └── test_login.py
+├── pages/                # Page Object classes
+│   ├── base_page.py      # Common methods (wrappers)
+│   └── login_page.py
+├── data/                 # Excel or JSON test data
+├── requirements.txt      # Project dependencies
+└── pytest.ini            # Pytest configuration
